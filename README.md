@@ -48,7 +48,7 @@ A simple RESTful Task Management API built with vanilla PHP, SQLite, and Docker,
    ```bash
    docker compose up -d
    ```
-3. Access the API at `http://localhost:8080`.
+3. Access the API at `http://localhost:8080/tasks`.
 
 ### Without Docker
 
@@ -80,7 +80,7 @@ A simple RESTful Task Management API built with vanilla PHP, SQLite, and Docker,
      }
      ```
 4. Start the web server and PHP-FPM.
-5. Access the API at your server’s URL (e.g., `http://localhost`).
+5. Access the API at your server’s URL (e.g., `http://localhost/tasks`).
 
 ## Running Tests
 
@@ -102,7 +102,3 @@ A simple RESTful Task Management API built with vanilla PHP, SQLite, and Docker,
 - The `test-api.sh` script provides an interactive way to test all endpoints.
 - The `id` auto-increment resets to 1 after `DELETE /tasks` or when the table is empty.
 - No external PHP dependencies; all code is vanilla PHP.
-
-```
-
-```
