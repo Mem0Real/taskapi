@@ -61,24 +61,6 @@ A simple RESTful Task Management API built with vanilla PHP, SQLite, and Docker,
    - Ubuntu: `sudo apt-get install php8.3 php8.3-sqlite3 sqlite3`
    - Windows: Install PHP 8.3 and SQLite (e.g., via XAMPP).
 3. Configure a web server (e.g., Nginx) to serve the `public/` directory:
-   - Example Nginx config:
-     ```nginx
-     server {
-         listen 80;
-         server_name localhost;
-         root /path/to/taskapi/public;
-         index index.php;
-         location / {
-             try_files $uri $uri/ /index.php?$query_string;
-         }
-         location ~ \.php$ {
-             fastcgi_pass 127.0.0.1:9000; # Adjust for your PHP-FPM setup
-             fastcgi_index index.php;
-             fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
-             include fastcgi_params;
-         }
-     }
-     ```
 4. Start the web server and PHP-FPM.
 5. Access the API at your server’s URL (e.g., `http://localhost/tasks`).
 
